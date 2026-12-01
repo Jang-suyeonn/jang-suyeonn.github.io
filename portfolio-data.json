@@ -1,0 +1,243 @@
+{
+ "v": 1,
+ "template": "atlas",
+ "info": {
+  "nameKo": "장수연",
+  "nameEn": "Jang, Su-Yeon",
+  "email": "asdfghjkl0610@naver.com",
+  "insta": "@tnnndus",
+  "school": "호서대학교 실내디자인학과",
+  "titleKo": "IEF. IMHA ENERGY FORUM",
+  "titleEn": "IEF. IMHA ENERGY FORUM",
+  "subtitle": "지역에너지와 공동체의 맞물림, 에너지 시민회의소",
+  "concept": "단절된 관계를 엮는 공간적 맞물림",
+  "keywords": [
+   "Interlocking",
+   "Community",
+   "Connectivity"
+  ],
+  "desc": "에너지 전환의 흐름 속에서 지역주민은 재생에너지 사업의 수혜자를 넘어 공동사업의 주체로 참여하고 있다. 그러나 이익을 공유하는 과정에서 분배의 형평성과 정보 공유, 이해관계의 조율이라는 새로운 과제가 나타나고 있다.\n\n국내 최초 재생에너지 집적화단지인 안동 임하댐은 주민참여형 수상태양광 발전사업이 이루어지는 장소로, 경제적 상생을 넘어 지역에너지와 공동체의 지속적인 관계 형성이 요구된다.\n\n본 프로젝트는 서로 다른 손가락이 맞물리는 ‘손깍지’를 공간적 모티브로 설정하였다. 교차하고 맞물리는 매스와 연속적인 동선을 통해 서로 다른 이해관계가 연결되고 조율되는 과정을 공간적으로 구현한다.\n\n경제적 참여를 넘어 주민이 에너지를 이해하고, 서로의 의견을 나누며, 함께 의사결정을 이루어가는 공동체 거점, ‘에너지 시민회의소’를 제안하고자 한다.",
+  "loc": "경상북도 안동시 임하면 호계길 264",
+  "program": "공공문화시설 · 에너지 시민회의소",
+  "area": "",
+  "year": "2026",
+  "positioning": "사회와 환경의 관계를 탐구하고, 사람과 장소를 연결하는 공간을 설계합니다.",
+  "about": "사회적 현상과 지역적 맥락에서 공간의 가능성을 발견합니다. 공간의 형태뿐만 아니라 사람의 움직임, 자연환경, 장소가 맺는 관계에 주목하며 이를 건축적 언어로 풀어내고자 합니다. 다양한 관계를 연결하고 일상의 경험을 확장하는 공간을 지향합니다.",
+  "youtube": "https://youtu.be/VYDrh8GKEH4",
+  "github": "jang-suyeon",
+  "repoMode": "user",
+  "repo": "portfolio"
+ },
+ "brand": {
+  "c1": "#F1F3F4",
+  "c2": "#30383D",
+  "c3": "#527B8E",
+  "font": "minimal",
+  "bg": "brand"
+ },
+ "motion": {
+  "intro": "curtain",
+  "reveal": "up",
+  "image": "parallax",
+  "progress": true,
+  "marquee": true,
+  "cursor": false
+ },
+ "sections": {
+  "concept": true,
+  "video": true,
+  "gallery": true,
+  "process": true,
+  "drawing": true,
+  "panel": true,
+  "about": true
+ },
+ "images": [
+  {
+   "out": "01-hero.jpg",
+   "name": "2026_웹용_p06_7.jpg",
+   "cat": "hero",
+   "caption": "OVERALL EXTERIOR VIEW",
+   "w": 2400,
+   "h": 1778
+  },
+  {
+   "out": "02-render.jpg",
+   "name": "2026_웹용_p07_10.jpg",
+   "cat": "render",
+   "caption": "LOBBY — MAIN HALL",
+   "w": 2400,
+   "h": 1523
+  },
+  {
+   "out": "03-render.jpg",
+   "name": "2026_웹용_p07_9.jpg",
+   "cat": "render",
+   "caption": "LOBBY — LOUNGE",
+   "w": 2400,
+   "h": 1523
+  },
+  {
+   "out": "04-render.jpg",
+   "name": "2026_웹용_p08_11.jpg",
+   "cat": "render",
+   "caption": "EXHIBITION — RAMP",
+   "w": 2080,
+   "h": 2400
+  },
+  {
+   "out": "05-render.jpg",
+   "name": "2026_웹용_p08_12.jpg",
+   "cat": "render",
+   "caption": "EXHIBITION — GALLERY",
+   "w": 2400,
+   "h": 1523
+  },
+  {
+   "out": "06-render.jpg",
+   "name": "2026_웹용_p05_5.jpg",
+   "cat": "render",
+   "caption": "\tOUTDOOR AGORA — UNDERCROFT",
+   "w": 2400,
+   "h": 1523
+  },
+  {
+   "out": "07-render.jpg",
+   "name": "2026_웹용_p04_3.jpg",
+   "cat": "render",
+   "caption": "AERIAL VIEW",
+   "w": 2400,
+   "h": 1523
+  },
+  {
+   "out": "08-render.jpg",
+   "name": "2026_웹용_p09_13.jpg",
+   "cat": "render",
+   "caption": "FORUM HALL",
+   "w": 2400,
+   "h": 1523
+  },
+  {
+   "out": "09-render.jpg",
+   "name": "2026_웹용_p05_6.jpg",
+   "cat": "render",
+   "caption": "\tEXTERIOR — WATERFRONT VIEW",
+   "w": 2400,
+   "h": 1605
+  },
+  {
+   "out": "10-render.jpg",
+   "name": "외부아고라_색감수정_2.png",
+   "cat": "render",
+   "caption": "OUTDOOR AGORA — STEPPED PLAZA",
+   "w": 2400,
+   "h": 1521
+  },
+  {
+   "out": "11-process.jpg",
+   "name": "02.jpg",
+   "cat": "process",
+   "caption": "BACKGROUND & ISSUE",
+   "w": 1280,
+   "h": 905
+  },
+  {
+   "out": "12-process.jpg",
+   "name": "2026_웹용_p02.jpg",
+   "cat": "process",
+   "caption": "SITE CONTEXT",
+   "w": 1800,
+   "h": 1273
+  },
+  {
+   "out": "13-process.jpg",
+   "name": "2026_웹용_p03.jpg",
+   "cat": "process",
+   "caption": "CONCEPT & PHYSICAL MODEL",
+   "w": 1800,
+   "h": 1273
+  },
+  {
+   "out": "14-process.jpg",
+   "name": "05.jpg",
+   "cat": "process",
+   "caption": "SITE PLAN & MASS PROCESS",
+   "w": 1280,
+   "h": 905
+  },
+  {
+   "out": "15-process.jpg",
+   "name": "06.jpg",
+   "cat": "process",
+   "caption": "SECTION",
+   "w": 1280,
+   "h": 905
+  },
+  {
+   "out": "16-process.jpg",
+   "name": "07.jpg",
+   "cat": "process",
+   "caption": "01 — LOBBY",
+   "w": 1280,
+   "h": 905
+  },
+  {
+   "out": "17-process.jpg",
+   "name": "08.jpg",
+   "cat": "process",
+   "caption": "02 — EXHIBITION",
+   "w": 1280,
+   "h": 905
+  },
+  {
+   "out": "18-process.jpg",
+   "name": "09.jpg",
+   "cat": "process",
+   "caption": "03 — FORUM HALL",
+   "w": 1280,
+   "h": 905
+  },
+  {
+   "out": "19-process.jpg",
+   "name": "2026_웹용_p10.jpg",
+   "cat": "process",
+   "caption": "04 — OUTDOOR AGORA",
+   "w": 1800,
+   "h": 1273
+  },
+  {
+   "out": "20-drawing.jpg",
+   "name": "스크린샷 2026-12-02 044348.png",
+   "cat": "drawing",
+   "caption": "LONGITUDINAL SECTION",
+   "w": 1891,
+   "h": 498
+  },
+  {
+   "out": "21-drawing.jpg",
+   "name": "2026_웹용_p04_2.jpg",
+   "cat": "drawing",
+   "caption": "SITE PLAN",
+   "w": 1230,
+   "h": 2400
+  },
+  {
+   "out": "22-drawing.jpg",
+   "name": "스크린샷 2026-12-02 045147.png",
+   "cat": "drawing",
+   "caption": "EXPLODED AXONOMETRIC",
+   "w": 463,
+   "h": 1108
+  },
+  {
+   "out": "23-panel.jpg",
+   "name": "장수연_20231608_폭 900mm x 높이 1500mm.jpg",
+   "cat": "panel",
+   "caption": "FINAL PRESENTATION BOARD",
+   "w": 1440,
+   "h": 2400
+  }
+ ],
+ "videos": [],
+ "savedAt": "2026-12-01T19:56:52.034Z"
+}
